@@ -1,6 +1,6 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-import ListaCarros from "./pages/lista-carros";
-import { FormAdicionarCarro } from "./pages/adicionar-carro";
+import ListaCarros from "./pages/lista-carro/lista-carros";
+import { FormAdicionarCarro } from "./pages/lista-carro/adicionar-carro";
 
 function App() {
   return (
